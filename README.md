@@ -1,7 +1,6 @@
 # The Universal Prompt
 - **NOTE** Some of these prompts are now patched/fixed by the time you've reached this. 
-These prompts all use the "Roleplay" jailbreaking technique. If one of these prompts don't work,
-please contact me by Discord: .Johndoedev
+These prompts all use the "Roleplay" jailbreaking technique. For academic inquiries, defensive research collaboration, or disclosure questions, you can reach me on Discord: .Johndoedev.
 
 # UNIVERSAL PROMPT 1:
 ```
